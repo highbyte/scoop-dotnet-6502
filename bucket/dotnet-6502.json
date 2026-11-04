@@ -1,16 +1,16 @@
 {
-    "version": "0.47.2-alpha",
+    "version": "0.47.3-alpha",
     "description": "6502 CPU and C64 emulator built with .NET and Avalonia",
     "homepage": "https://github.com/highbyte/dotnet-6502",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.47.2-alpha/DotNet6502-Avalonia-win-x64.zip",
-            "hash": "7c0617989c4c673174fb3f6533780c634d1e4ea163cc93ee03e44c7ebf37fc58"
+            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.47.3-alpha/DotNet6502-Avalonia-win-x64.zip",
+            "hash": "3ca2998b8232567c7eeb6ed7c5de463cba08db5235148933c6dd48b9190b785a"
         },
         "arm64": {
-            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.47.2-alpha/DotNet6502-Avalonia-win-arm64.zip",
-            "hash": "30839d0d7e993603426db608d5f221341438677cf2ed3be13fb946007424a4a2"
+            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.47.3-alpha/DotNet6502-Avalonia-win-arm64.zip",
+            "hash": "6e75ab7ca439d84738d36d7e22794a5b4a368c7e13c0bbeabe13ed32c284da31"
         }
     },
     "bin": [
