@@ -1,16 +1,16 @@
 {
-    "version": "0.47.3-alpha",
+    "version": "0.48.0-alpha",
     "description": "Remote control CLI client for the dotnet-6502 emulator",
     "homepage": "https://github.com/highbyte/dotnet-6502",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.47.3-alpha/DotNet6502-RemoteClient-win-x64.zip",
-            "hash": "426b75ad1201ce3d6e2076f0260654bb50a25769ca0fb525637232587c017d07"
+            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.48.0-alpha/DotNet6502-RemoteClient-win-x64.zip",
+            "hash": "66f98ef0b4771729a04dc766e7b3a957fff4cc1197322b22088b54eea3693e3f"
         },
         "arm64": {
-            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.47.3-alpha/DotNet6502-RemoteClient-win-arm64.zip",
-            "hash": "675e5f378a1f85d33a7032aff021e9b2006cd41ec06c0ffd07c45b2700d3abd2"
+            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.48.0-alpha/DotNet6502-RemoteClient-win-arm64.zip",
+            "hash": "26b720c575f7093e5c8a6953560803b7a2ff13218a94c97199e17907f34d2f7f"
         }
     },
     "bin": [

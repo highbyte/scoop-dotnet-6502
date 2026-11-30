@@ -1,16 +1,16 @@
 {
-    "version": "0.47.3-alpha",
+    "version": "0.48.0-alpha",
     "description": "Interactive terminal (TUI) 6502/C64 emulator host",
     "homepage": "https://github.com/highbyte/dotnet-6502",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.47.3-alpha/DotNet6502-Terminal-win-x64.zip",
-            "hash": "f28118abd6cfbe3364def561c05cbb4a4911ca2745b1603abe003f5091d09260"
+            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.48.0-alpha/DotNet6502-Terminal-win-x64.zip",
+            "hash": "30a6436717b6eb299d8417d4755944afa5bcf07bf8b02d261676cb6adf01fa79"
         },
         "arm64": {
-            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.47.3-alpha/DotNet6502-Terminal-win-arm64.zip",
-            "hash": "1ef0da41aa7be94c89083f90344db99812c3bdb1d63375c2fcf378402eb65d64"
+            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.48.0-alpha/DotNet6502-Terminal-win-arm64.zip",
+            "hash": "2218bd6685383c17e7be59e4faa4cc5ff77433f3faab4bca60d680e90d31e05e"
         }
     },
     "bin": [

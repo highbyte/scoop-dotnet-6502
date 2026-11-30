@@ -1,16 +1,16 @@
 {
-    "version": "0.47.3-alpha",
+    "version": "0.48.0-alpha",
     "description": "Headless 6502/C64 emulator driven by CLI arguments and Lua scripts",
     "homepage": "https://github.com/highbyte/dotnet-6502",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.47.3-alpha/DotNet6502-Headless-win-x64.zip",
-            "hash": "9c6977b1b25d5b5631867adb09e0c73a5a3e26f9f9d4f324d69a8ee5d8a4035c"
+            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.48.0-alpha/DotNet6502-Headless-win-x64.zip",
+            "hash": "a563cbdbba4e4c1e774eb642c187cb6b021810aebe8daeb0ad76a2fb717e555f"
         },
         "arm64": {
-            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.47.3-alpha/DotNet6502-Headless-win-arm64.zip",
-            "hash": "212222af2364d3356cc3f21f0978703d9eab3954aa6ff598e3a21d463a5dee54"
+            "url": "https://github.com/highbyte/dotnet-6502/releases/download/v0.48.0-alpha/DotNet6502-Headless-win-arm64.zip",
+            "hash": "3c0bd1bddd2fa4ed1b5e9ed9da4a7186577f7b44b2dc997d6cdfa297d2a4ecdc"
         }
     },
     "bin": [
